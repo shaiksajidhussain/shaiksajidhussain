@@ -1,4 +1,6 @@
+
 <div align="center">
+
 <img src="./assets/hero.svg" width="100%" alt="Sajid Hussain — digital engineering"/>
 
 [Portfolio](https://sanjusazid.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/shaiksajidhussain/) · [Email](mailto:sanjusazid0@gmail.com) · [Instagram](https://www.instagram.com/sanju__crazy/)
@@ -7,7 +9,7 @@
 
 <img src="./assets/terminal.svg" width="100%" alt="Developer terminal"/>
 
-<img src="./assets/projects.svg" width="100%" alt="Selected work: INKU, AI automation and web engineering"/>
+<img src="./assets/developer-universe.png" width="100%" alt="Developer Universe — INKU, Intelligence, Web Studio and Design Lab"/>
 
 <div align="right">
 
