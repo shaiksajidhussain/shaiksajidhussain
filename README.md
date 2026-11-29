@@ -1,7 +1,7 @@
 <div align="center">
 <img src="./assets/hero.svg" width="100%" alt="Sajid Hussain — digital engineering"/>
 
-[Portfolio](https://sanjusazid.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/shaiksajidhussain/) · [Email](mailto:sanjusazid0@gmail.com) · [Instagram](https://www.instagram.com/sanju__crazy/)
+[Portfolio](https://sanjusazid.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/shaiksajidhussain/) · [Email](mailto:sanjusazid0@gmail.com) · [Instagram](https://www.instagram.com/sanju__crazy/)
 
 </div>
 
